@@ -1,0 +1,89 @@
+.container{
+    max-width: 900px;
+    padding: 2px 32px;
+    margin: 10 auto;
+    border: none;
+    background-color: #fefcf85f;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+body{
+    font-size: 50px;
+    background-color: #ffe8f0;
+    
+}
+
+.center {
+    font-family: "Sniglet", sans-serif;
+    font-size: 20px;
+    color: #555555;
+    text-align: center;
+    
+}
+
+h1{
+    font-family: "Damion", serif;
+    font-size: 64px;
+    color: #D97A9A;
+    text-shadow:
+    1px 0 2px rgba(255,120,180,.4),
+    1px 0 2px rgba(255,120,180,.3);
+    position: relative;
+    text-align: center;
+    
+
+}
+
+.heart p{
+    color: #D97A9A;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+    
+}
+
+h2{
+    font-family: "Damion", serif;
+    text-align: left;
+    font-size: 42px;
+    color: #D97A9A;
+}
+
+h2::before{
+    content: "❤";
+    color: #D97A9A;
+    font-size: .3em;
+    vertical-align: 9px;
+    margin-right: 4px;
+}
+
+.left {
+    text-align: left;
+    font-family: "Sniglet", sans-serif;
+    font-size: 20px;
+    color: #555555;
+}
+
+.urdu{
+    font-family: "Noto Nastaliq Urdu", serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+button{
+    border: none;
+    font-size: 20px;
+    background-color: #ebabc0;
+    font-family: "Sniglet", sans-serif;
+    color: #555555;
+    padding: 5px 4px;
+    border-radius: 8px;
+}
+
+button:active{
+    transform: translateY(2px);
+    transition: 0.1s linear;
+}
+
+
